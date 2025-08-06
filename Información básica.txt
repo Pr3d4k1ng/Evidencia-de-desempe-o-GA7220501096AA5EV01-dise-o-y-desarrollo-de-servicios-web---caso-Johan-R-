@@ -1,0 +1,4 @@
+Esta pagina esta creada con node y express js para el backend, mysql para las bases de datos
+y se utiliza xampp para acceder al puerto en el que se ejecuta mysql.
+el usuario para acceder es: Johan
+y su contraseña es: 7777777
